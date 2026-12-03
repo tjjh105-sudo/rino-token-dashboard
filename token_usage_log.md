@@ -773,3 +773,4 @@ Run "openclaw doctor --fix" to apply changes.
 | 2026-12-03 | 05:30 AM | google/gemini-3-flash-preview | 27500 | 250 | 27750 | log: token usage (morning routine) |
 | 2026-12-03 | 10:43 AM | google/gemini-3-flash-preview | 258000 | 332 | 258332 | log: add calendar event (1/4 課發會) |
 | 2026-12-03 | 10:45 AM | google/gemini-3-flash-preview | 1000000 | 486 | 1000486 | log: add calendar event (12/4 考績會) |
+| 2026-12-04 | 05:30 AM | google/gemini-3-flash-preview | 27500 | 250 | 27750 | log: token usage (morning routine) |
